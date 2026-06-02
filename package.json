@@ -1,0 +1,13 @@
+{
+  "name": "weiyu-calendar",
+  "version": "1.0.0",
+  "description": "Fish tank calendar with Markdown file storage.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/clear-old-records.test.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
